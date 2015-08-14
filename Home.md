@@ -32,7 +32,7 @@ Was this tool helpful? This makes me happy! You could buy me a virtual beer if y
 
 ### Q: I have some feedback/comments/ideas...
 
-Please contact me via e-mail: feedback.my.projects@gmail.com
+Please contact me via e-mail: artem . ogre @ gmail.com
 
 
 _Copyright (c) 2014 Artem Amirkhanov_
